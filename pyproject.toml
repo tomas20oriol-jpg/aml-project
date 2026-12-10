@@ -1,0 +1,25 @@
+[project]
+name = "aml-project"
+version = "0.1.0"
+description = "Proyecto AML"
+authors = [{ name = "Tomas Oriol" }]
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+]
+
+[tool.poetry]
+packages = [{ include = "aml_project", from = "src" }]
+
+[tool.poetry.group.dev.dependencies]
+ipykernel = "*"
+pytest = "*"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
