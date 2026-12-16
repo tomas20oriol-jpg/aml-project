@@ -14,3 +14,6 @@ models/*
 # Secretos
 .env
 .claude/settings.local.json
+
+# Claude
+CLAUDE.md
