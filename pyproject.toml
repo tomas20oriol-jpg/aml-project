@@ -12,6 +12,8 @@ dependencies = [
     "matplotlib",
     "seaborn",
     "pillow (>=13.0.0,<14.0.0)",
+    "xgboost (>=3.4.1,<4.0.0)",
+    "imbalanced-learn (>=0.14.2,<0.15.0)",
 ]
 
 [tool.poetry]
